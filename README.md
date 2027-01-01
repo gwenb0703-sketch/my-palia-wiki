@@ -2,11 +2,15 @@
 
 A free, unofficial companion for the game Palia™. It is one HTML file that works offline, with no account, ads or tracking.
 
+**[Open My Palia Wiki](https://gwenb0703-sketch.github.io/my-palia-wiki/)**
+
 ![The home page, with a search box and cards for each feature](screenshot.jpg)
 
 ## Use it
 
-Download `index.html` and open it in any modern browser.
+Open it [in your browser](https://gwenb0703-sketch.github.io/my-palia-wiki/), on a computer or a phone.
+
+To use it offline, download `index.html` and open the file in any modern browser. The web version and a downloaded copy save their quest ticks and settings separately. You can move them with the backup in Settings.
 
 ## What it does
 
