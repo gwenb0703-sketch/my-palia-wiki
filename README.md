@@ -10,7 +10,7 @@ A free, unofficial companion for the game Palia™. It is one HTML file that wor
 
 Open it [in your browser](https://gwenb0703-sketch.github.io/my-palia-wiki/), on a computer or a phone.
 
-To use it offline, download `index.html` and open the file in any modern browser. The web version and a downloaded copy save their quest ticks and settings separately. You can move them with the backup in Settings.
+To use it offline, download `index.html` and open the file in any modern browser. The web version and a downloaded copy save their ticks and settings separately. You can move them with the backup in Settings.
 
 ## What it does
 
@@ -18,13 +18,14 @@ To use it offline, download `index.html` and open the file in any modern browser
 - **Right now:** which fish and bugs are out at this moment, on a live Palia clock.
 - **Maps and routes:** four hand-drawn maps that plan a quick walk for what you need.
 - **Quest helper:** 364 quests, one step at a time, without spoiling the story.
+- **Collection tracker:** tick off fish, bugs and bundle items, then see only what you still need.
 - **People:** daily routines, gifts, friendship and a romance guide.
 - **Crafting calculator:** one shopping list for everything you want to make.
 - **Garden layouts, shops, bundles, arrow and pick breakpoints**, and more.
 
 ## Easy to read and use
 
-Settings has three text sizes, plainer letters, stronger contrast, light and dark looks, and a switch to stop all movement. The quest ticks, saved pages and settings stay in your browser, and you can back them up to a file.
+Settings has three text sizes, plainer letters, stronger contrast, light and dark looks, and a switch to stop all movement. Your ticks, saved pages and settings stay in your browser, and you can back them up to a file.
 
 ## How accurate is it?
 
